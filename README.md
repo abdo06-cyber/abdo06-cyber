@@ -13,7 +13,6 @@ I'm interested in Artificial Intelligence, Machine Learning, Deep Learning, and 
 - **Deep Learning** 
 - **Backend & APIs** 
 - **Databases** 
-- **Tools:**
 
 ###  Featured Projects
 
