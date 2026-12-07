@@ -8,12 +8,12 @@ I'm interested in Artificial Intelligence, Machine Learning, Deep Learning, and 
 
 ###  Technical Skills
 
-- **Programming:** Python, Java, SQL, JavaScript
-- **Machine Learning:** Scikit-learn, Pandas, NumPy
-- **Deep Learning:** TensorFlow, Keras
-- **Backend & APIs:** FastAPI, Laravel
-- **Databases:** MySQL
-- **Tools:** Git, GitHub, Linux
+- **Programming**
+- **Machine Learning**
+- **Deep Learning** 
+- **Backend & APIs** 
+- **Databases** 
+- **Tools:**
 
 ###  Featured Projects
 
